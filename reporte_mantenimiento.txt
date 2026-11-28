@@ -1,17 +1,17 @@
 REPORTE DE MANTENIMIENTO — CÓDIGO MASTER
-Entradas antes: 99325
+Entradas antes: 99323
 Duplicados exactos eliminados: 0
-Enlaces comprobados en este lote: 4326
+Enlaces comprobados en este lote: 5000
 Reintentos ante fallos transitorios: hasta 3 intentos por URL
 Fuentes de reemplazo no disponibles: 1
 Criterio de retiro: todos los intentos deben responder HTTP 404/410.
 Enlaces sustituidos con una alternativa válida: 0
 Enlaces confirmados 404/410 sin sustituto y retirados: 2
-Enlaces restringidos 401/403 conservados: 0
-Enlaces inciertos comprobados y conservados: 1203
-Enlaces aún pendientes de revisión: 94999
-Entradas finales: 99323
-Próxima posición de revisión: 1
+Enlaces restringidos 401/403 conservados: 1380
+Enlaces inciertos comprobados y conservados: 1417
+Enlaces aún pendientes de revisión: 94323
+Entradas finales: 99321
+Próxima posición de revisión: 5001
 
 Entradas finales por grupo:
 - 24/7: 117
@@ -100,7 +100,7 @@ Entradas finales por grupo:
 - XXX ADULTOS: 23
 - Zona Retro: 6
 - ️ Argentina: 35
-- ️ Argentina Regionales: 36
+- ️ Argentina Regionales: 35
 - ️ Bolivia: 45
 - ️ Brasil: 53
 - ️ CHILE: 28
@@ -143,7 +143,7 @@ Entradas finales por grupo:
 - ️ Puerto Rico: 10
 - ️ RADIO PERU: 13
 - ️ RADIOS ARGENTINA: 11
-- ️ RADIOS CHILE: 60
+- ️ RADIOS CHILE: 59
 - ️ RADIOS COLOMBIA: 12
 - ️ RADIOS MEXICO: 12
 - ️ República Dominicana: 4
@@ -249,5 +249,5 @@ Entradas finales por grupo:
 - ️Western: 105
 
 Elementos retirados sin sustituto (solo nombres; no se publican URLs):
-- Real Madrid: hasta el final S01 E02 [SERIE DE DOCUMENTALES]
-- Wu-Tang: An American Saga S03 E09 [DISNEY - Star+]
+- RADIO PUNTO 7 (PUERTO MONTT) [️ RADIOS CHILE]
+- Canal 10 Cordoba - Cordoba [️ Argentina Regionales]

@@ -109,8 +109,6 @@ http://redworld.pro:8880/live/56997763248f/YZqcYbQdQzUh/166752.m3u8
 http://redworld.pro:8880/live/56997763248f/YZqcYbQdQzUh/166753.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="RADIO PUNTO 7 (VALDIVIA)" tvg-logo="http://goldfull.pro:8880/images/b7d89638dad257d91c73a4463a2a86d3.png" group-title="️ RADIOS CHILE",RADIO PUNTO 7 (VALDIVIA)
 http://redworld.pro:8880/live/56997763248f/YZqcYbQdQzUh/166756.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="RADIO PUNTO 7 (PUERTO MONTT)" tvg-logo="http://goldfull.pro:8880/images/b7d89638dad257d91c73a4463a2a86d3.png" group-title="️ RADIOS CHILE",RADIO PUNTO 7 (PUERTO MONTT)
-http://redworld.pro:8880/live/56997763248f/YZqcYbQdQzUh/166757.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="RADIO PICARONA" tvg-logo="http://goldfull.pro:8880/images/206018819522afdb10cf88dca274416b.png" group-title="️ RADIOS CHILE",RADIO PICARONA
 http://redworld.pro:8880/live/56997763248f/YZqcYbQdQzUh/166758.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="RADIO TROPICAL STEREO" tvg-logo="http://goldfull.pro:8880/images/604aead3c073dd0ebcf824f0bb33bda4.png" group-title="️ RADIOS CHILE",RADIO TROPICAL STEREO
@@ -685,8 +683,6 @@ http://redworld.pro:8880/live/56997763248f/YZqcYbQdQzUh/359935.m3u8
 http://redworld.pro:8880/live/56997763248f/YZqcYbQdQzUh/359936.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Canal Azm Tv - Chubut" tvg-logo="" group-title="️ Argentina Regionales",Canal Azm Tv - Chubut
 http://redworld.pro:8880/live/56997763248f/YZqcYbQdQzUh/359938.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Canal 10 Cordoba - Cordoba" tvg-logo="" group-title="️ Argentina Regionales",Canal 10 Cordoba - Cordoba
-http://redworld.pro:8880/live/56997763248f/YZqcYbQdQzUh/359940.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Canal unitv - Cordoba" tvg-logo="" group-title="️ Argentina Regionales",Canal unitv - Cordoba
 http://redworld.pro:8880/live/56997763248f/YZqcYbQdQzUh/359942.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Canal 9 Río cuarto Tv - Cordoba" tvg-logo="" group-title="️ Argentina Regionales",Canal 9 Río cuarto Tv - Cordoba
