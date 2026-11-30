@@ -1,17 +1,17 @@
 REPORTE DE MANTENIMIENTO — CÓDIGO MASTER
-Entradas antes: 99316
+Entradas antes: 99315
 Duplicados exactos eliminados: 0
 Enlaces comprobados en este lote: 5000
 Reintentos ante fallos transitorios: hasta 3 intentos por URL
 Fuentes de reemplazo no disponibles: 1
 Criterio de retiro: todos los intentos deben responder HTTP 404/410.
-Enlaces sustituidos con una alternativa válida: 0
-Enlaces confirmados 404/410 sin sustituto y retirados: 1
-Enlaces restringidos 401/403 conservados: 1701
-Enlaces inciertos comprobados y conservados: 941
-Enlaces aún pendientes de revisión: 94316
-Entradas finales: 99315
-Próxima posición de revisión: 5001
+Enlaces sustituidos con una alternativa válida: 2
+Enlaces confirmados 404/410 sin sustituto y retirados: 2
+Enlaces restringidos 401/403 conservados: 198
+Enlaces inciertos comprobados y conservados: 1944
+Enlaces aún pendientes de revisión: 94315
+Entradas finales: 99313
+Próxima posición de revisión: 10000
 
 Entradas finales por grupo:
 - 24/7: 117
@@ -65,7 +65,7 @@ Entradas finales por grupo:
 - NOTICIA: 11
 - NUEVAS: 1095
 - PELICULAS CLASICAS: 403
-- PELICULAS DE COMEDIAS: 1112
+- PELICULAS DE COMEDIAS: 1111
 - PELICULAS DE DRAMA: 1058
 - PELICULAS DE TERROR: 763
 - PELICULAS EROTICAS: 6
@@ -90,7 +90,7 @@ Entradas finales por grupo:
 - SERIES EN EMISION: 159
 - SERIES FICCION: 71
 - SERIES INFANTILES: 535
-- Sin categoria: 3519
+- Sin categoria: 3518
 - TELENOVELAS: 14
 - TERROR 2: 1
 - URUGUAY: 28
@@ -249,4 +249,5 @@ Entradas finales por grupo:
 - ️Western: 105
 
 Elementos retirados sin sustituto (solo nombres; no se publican URLs):
-- ADN TV [️ CHILE REGIONALES]
+- mamá (2022) [Sin categoria]
+- A mi altura 2 (2022) [PELICULAS DE COMEDIAS]
