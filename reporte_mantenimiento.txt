@@ -1,17 +1,17 @@
 REPORTE DE MANTENIMIENTO — CÓDIGO MASTER
-Entradas antes: 99304
+Entradas antes: 99302
 Duplicados exactos eliminados: 0
 Enlaces comprobados en este lote: 5000
 Reintentos ante fallos transitorios: hasta 3 intentos por URL
 Fuentes de reemplazo no disponibles: 1
 Criterio de retiro: todos los intentos deben responder HTTP 404/410.
 Enlaces sustituidos con una alternativa válida: 0
-Enlaces confirmados 404/410 sin sustituto y retirados: 2
-Enlaces restringidos 401/403 conservados: 431
-Enlaces inciertos comprobados y conservados: 1840
-Enlaces aún pendientes de revisión: 94304
+Enlaces confirmados 404/410 sin sustituto y retirados: 0
+Enlaces restringidos 401/403 conservados: 323
+Enlaces inciertos comprobados y conservados: 1260
+Enlaces aún pendientes de revisión: 94302
 Entradas finales: 99302
-Próxima posición de revisión: 10001
+Próxima posición de revisión: 14999
 
 Entradas finales por grupo:
 - 24/7: 117
@@ -249,5 +249,3 @@ Entradas finales por grupo:
 - ️Western: 105
 
 Elementos retirados sin sustituto (solo nombres; no se publican URLs):
-- A través de mi ventana (2022) [PELICULAS DE DRAMA]
-- El regreso a casa de Madea (2022) [PELICULAS DE COMEDIAS]
